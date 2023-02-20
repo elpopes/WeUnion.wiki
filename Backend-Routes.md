@@ -73,3 +73,11 @@ app.get('/unions/:id/votes', (req, res) => {
 app.get('/unions/:id/griefs/:griefId/majority', (req, res) => {
   // Get the Majority for a Grievance
 });
+
+app.get('/unions/:id/actions/:actionId/majority', (req, res) => {
+  // Get the Majority for an Action
+});
+
+app.get('/unions/:id/majority', (req, res) => {
+  // Get the Majority to Dissolve the Union
+});
